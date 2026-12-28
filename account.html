@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حساب کاربری | صنعت‌تامین</title>
+  <meta name="description" content="مدیریت حساب کاربری، سفارش‌ها، نشانی‌ها و تنظیمات.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="account">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="صنعت‌تامین، صفحه اصلی">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v4"></path><path d="m16.2 7.8 2.9-2.9"></path><path d="M18 12h4"></path><path d="m16.2 16.2 2.9 2.9"></path><path d="M12 18v4"></path><path d="m4.9 19.1 2.9-2.9"></path><path d="M2 12h4"></path><path d="m4.9 4.9 2.9 2.9"></path><circle cx="12" cy="12" r="3"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">صنعت‌تامین</span>
+          <span class="brand-sub">تجهیزات و قطعات مهندسی</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="منوی اصلی">
+        <a class="nav-link" data-page="index.html" href="index.html">صفحه اصلی</a>
+        <a class="nav-link" data-page="products.html" href="products.html">محصولات</a>
+        <a class="nav-link" data-page="about.html" href="about.html">درباره ما</a>
+        <a class="nav-link" data-page="contact.html" href="contact.html">تماس با ما</a>
+      </nav>
+      <div class="header-search">
+        <form class="js-search-form" role="search" aria-label="جستجوی محصولات">
+          <input type="search" name="q" placeholder="جستجوی قطعه، کد فنی یا برند..." autocomplete="off">
+          <button type="submit" class="search-submit" aria-label="جستجو">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+          </button>
+        </form>
+      </div>
+      <div class="header-actions">
+        <a class="icon-btn js-auth-link" href="login.html" aria-label="ورود یا ثبت نام" title="حساب کاربری">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0"></path><circle cx="12" cy="8" r="4"></circle></svg>
+        </a>
+        <a class="icon-btn" href="wishlist.html" aria-label="علاقه‌مندی‌ها" title="علاقه‌مندی‌ها">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.8 8.6a4.5 4.5 0 0 0-7.8-3L12 6.6l-1-1a4.5 4.5 0 0 0-7.8 3c0 1.5.6 2.9 1.7 3.9L12 19.7l7.1-7.2c1.1-1 1.7-2.4 1.7-3.9Z"/></svg>
+          <span class="badge-count js-wish-count" aria-hidden="true">0</span>
+        </a>
+        <a class="icon-btn" href="cart.html" aria-label="سبد خرید" title="سبد خرید">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 5h2l2.1 10.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L20 8H7"></path><circle cx="9" cy="19" r="1.5"></circle><circle cx="16" cy="19" r="1.5"></circle></svg>
+          <span class="badge-count js-cart-count" aria-hidden="true">0</span>
+        </a>
+        <button type="button" class="icon-btn mobile-toggle" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <div class="container">
+        <nav class="mobile-nav-links" aria-label="منوی موبایل">
+          <a href="index.html">صفحه اصلی</a>
+          <a href="products.html">محصولات</a>
+          <a href="about.html">درباره ما</a>
+          <a href="contact.html">تماس با ما</a>
+          <a href="tracking.html">پیگیری سفارش</a>
+          <a href="account.html" class="js-auth-link">حساب کاربری</a>
+        </nav>
+        <div class="mobile-search">
+          <form class="js-search-form" role="search" aria-label="جستجوی محصولات">
+            <input type="search" name="q" placeholder="جستجوی قطعه یا کد فنی...">
+          </form>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="مسیر صفحه">
+          <a href="index.html">صفحه اصلی</a>
+          <span class="sep" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m15 18-6-6 6-6"/></svg></span>
+          <span class="current">حساب کاربری</span>
+        </nav>
+        <div class="page-hero-inner">
+          <div>
+            <h1>حساب کاربری</h1>
+            <p>مدیریت سفارش‌ها، اطلاعات حساب، نشانی‌ها و تنظیمات.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="account-section">
+      <div class="container account-layout" id="account-root">
+        <aside class="account-sidebar">
+          <div class="account-user-card">
+            <div class="account-avatar" id="account-avatar">کا</div>
+            <div style="min-width:0;">
+              <div class="account-user-name" id="account-name">کاربر صنعت‌تامین</div>
+              <div class="account-user-email" id="account-email">-</div>
+            </div>
+          </div>
+
+          <nav class="account-nav" aria-label="بخش‌های حساب کاربری">
+            <button type="button" class="account-nav-item active" data-tab="dashboard">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v5h-8zM13 10h8v11h-8zM3 13h8v8H3z"/></svg>
+              پیشخوان
+            </button>
+            <button type="button" class="account-nav-item" data-tab="profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="8" r="4"/></svg>
+              پروفایل
+            </button>
+            <button type="button" class="account-nav-item" data-tab="orders">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              سفارش‌های من
+            </button>
+            <button type="button" class="account-nav-item" data-tab="tracking">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+              پیگیری سفارش
+            </button>
+            <button type="button" class="account-nav-item" data-tab="addresses">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              نشانی‌ها
+            </button>
+            <button type="button" class="account-nav-item" data-tab="wishlist">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.8 8.6a4.5 4.5 0 0 0-7.8-3L12 6.6l-1-1a4.5 4.5 0 0 0-7.8 3c0 1.5.6 2.9 1.7 3.9L12 19.7l7.1-7.2c1.1-1 1.7-2.4 1.7-3.9Z"/></svg>
+              علاقه‌مندی‌ها
+            </button>
+            <button type="button" class="account-nav-item" data-tab="tickets">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              تیکت‌های پشتیبانی
+            </button>
+            <button type="button" class="account-nav-item" data-tab="settings">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 0 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 0 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3h.1A1.7 1.7 0 0 0 10 3.1V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8v.1c.2.6.8 1 1.5 1H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg>
+              تنظیمات
+            </button>
+            <button type="button" class="account-nav-item danger" data-action="logout">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+              خروج از حساب
+            </button>
+          </nav>
+        </aside>
+
+        <div class="account-main">
+          <div class="account-mobile-nav">
+            <label class="sr-only" for="account-tab-select">انتخاب بخش</label>
+            <select id="account-tab-select">
+              <option value="dashboard">پیشخوان</option>
+              <option value="profile">پروفایل</option>
+              <option value="orders">سفارش‌های من</option>
+              <option value="tracking">پیگیری سفارش</option>
+              <option value="addresses">نشانی‌ها</option>
+              <option value="wishlist">علاقه‌مندی‌ها</option>
+              <option value="tickets">تیکت‌های پشتیبانی</option>
+              <option value="settings">تنظیمات</option>
+            </select>
+          </div>
+
+          <!-- Dashboard -->
+          <div class="account-tab active" id="tab-dashboard">
+            <div class="account-stats">
+              <div class="stat-card"><div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><div class="stat-meta"><span class="label">سفارش‌ها</span><span class="value" id="stat-orders">۰</span></div></div>
+              <div class="stat-card"><div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 8.6a4.5 4.5 0 0 0-7.8-3L12 6.6l-1-1a4.5 4.5 0 0 0-7.8 3c0 1.5.6 2.9 1.7 3.9L12 19.7l7.1-7.2c1.1-1 1.7-2.4 1.7-3.9Z"/></svg></div><div class="stat-meta"><span class="label">علاقه‌مندی‌ها</span><span class="value" id="stat-wishlist">۰</span></div></div>
+              <div class="stat-card"><div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="stat-meta"><span class="label">تیکت‌های باز</span><span class="value" id="stat-tickets">۰</span></div></div>
+              <div class="stat-card"><div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><div class="stat-meta"><span class="label">نشانی‌ها</span><span class="value" id="stat-addresses">۰</span></div></div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>آخرین سفارش‌ها</h2>
+                  <p>سفارش‌های اخیر خود را مشاهده و پیگیری کنید.</p>
+                </div>
+                <button type="button" class="link-btn" data-tab-jump="orders">مشاهده همه</button>
+              </div>
+              <div id="recent-orders"></div>
+            </div>
+          </div>
+
+          <!-- Profile -->
+          <div class="account-tab" id="tab-profile">
+            <div class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>اطلاعات پروفایل</h2>
+                  <p>اطلاعات حساب خود را مشاهده و ویرایش کنید.</p>
+                </div>
+              </div>
+              <form id="profile-form" novalidate>
+                <div class="form-message" aria-live="polite"></div>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="pf-name">نام و نام خانوادگی *</label>
+                    <input id="pf-name" class="field-input" type="text" placeholder="نام کامل">
+                    <div class="field-error" id="err-pf-name"></div>
+                  </div>
+                  <div class="field">
+                    <label for="pf-phone">شماره تماس</label>
+                    <input id="pf-phone" class="field-input" type="tel" inputmode="tel" placeholder="مثال: ۰۹۱۲۳۴۵۶۷۸۹">
+                    <div class="field-error" id="err-pf-phone"></div>
+                  </div>
+                  <div class="field">
+                    <label for="pf-email">ایمیل</label>
+                    <input id="pf-email" class="field-input" type="email" disabled>
+                    <p class="field-hint">ایمیل ورود قابل تغییر نیست.</p>
+                  </div>
+                  <div class="field">
+                    <label for="pf-company">نام شرکت / سازمان</label>
+                    <input id="pf-company" class="field-input" type="text" placeholder="اختیاری">
+                  </div>
+                  <div class="field">
+                    <label for="pf-national">کد ملی</label>
+                    <input id="pf-national" class="field-input" type="text" inputmode="numeric" placeholder="اختیاری">
+                    <div class="field-error" id="err-pf-national"></div>
+                  </div>
+                  <div class="field">
+                    <label for="pf-job">سمت / عنوان شغلی</label>
+                    <input id="pf-job" class="field-input" type="text" placeholder="اختیاری">
+                  </div>
+                </div>
+                <div style="margin-top:20px;">
+                  <button type="submit" class="btn btn-primary">ذخیره تغییرات</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Orders -->
+          <div class="account-tab" id="tab-orders">
+            <div class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>سفارش‌های من</h2>
+                  <p>تاریخچه و وضعیت سفارش‌های ثبت‌شده.</p>
+                </div>
+                <a class="btn btn-outline btn-sm" href="products.html">ثبت سفارش جدید</a>
+              </div>
+              <div class="order-list" id="orders-list"></div>
+            </div>
+          </div>
+
+          <!-- Tracking -->
+          <div class="account-tab" id="tab-tracking">
+            <div class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>پیگیری سفارش</h2>
+                  <p>شماره سفارش را وارد کنید تا وضعیت آن نمایش داده شود.</p>
+                </div>
+              </div>
+              <div class="tracking-search">
+                <label class="sr-only" for="tracking-code">شماره سفارش</label>
+                <input type="text" id="tracking-code" class="field-input" placeholder="مثال: ST-140305-1234">
+                <button type="button" class="btn btn-primary" id="tracking-search-btn">پیگیری</button>
+              </div>
+              <div id="tracking-result">
+                <div class="notice-bar">شماره سفارش را وارد کنید تا وضعیت آن نمایش داده شود. شماره سفارش در صفحه تایید سفارش و بخش تاریخچه سفارش‌ها موجود است.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Addresses -->
+          <div class="account-tab" id="tab-addresses">
+            <div class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>نشانی‌های من</h2>
+                  <p>نشانی‌های ارسال را مدیریت کنید.</p>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm" id="add-address-btn">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  افزودن نشانی
+                </button>
+              </div>
+              <div id="addresses-list"></div>
+            </div>
+          </div>
+
+          <!-- Wishlist -->
+          <div class="account-tab" id="tab-wishlist">
+            <div class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>علاقه‌مندی‌ها</h2>
+                  <p>محصولاتی که برای بعد ذخیره کرده‌اید.</p>
+                </div>
+                <a class="btn btn-outline btn-sm" href="products.html">مشاهده محصولات</a>
+              </div>
+              <div id="wishlist-list"></div>
+            </div>
+          </div>
+
+          <!-- Tickets summary -->
+          <div class="account-tab" id="tab-tickets">
+            <div class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>تیکت‌های پشتیبانی</h2>
+                  <p>درخواست‌ها و پیام‌های پشتیبانی خود را مدیریت کنید.</p>
+                </div>
+                <a class="btn btn-primary btn-sm" href="tickets.html">مشاهده همه تیکت‌ها</a>
+              </div>
+              <div id="account-tickets-list"></div>
+            </div>
+          </div>
+
+          <!-- Settings -->
+          <div class="account-tab" id="tab-settings">
+            <div class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>تغییر رمز عبور</h2>
+                  <p>برای امنیت بیشتر، رمز عبور قوی انتخاب کنید.</p>
+                </div>
+              </div>
+              <form id="password-form" novalidate>
+                <div class="form-message" aria-live="polite"></div>
+                <div class="form-grid">
+                  <div class="field full">
+                    <label for="cur-password">رمز عبور فعلی</label>
+                    <input id="cur-password" class="field-input" type="password" autocomplete="current-password">
+                    <div class="field-error" id="err-cur-password"></div>
+                  </div>
+                  <div class="field">
+                    <label for="new-password">رمز عبور جدید</label>
+                    <input id="new-password" class="field-input" type="password" autocomplete="new-password" placeholder="حداقل ۶ کاراکتر">
+                    <div class="field-error" id="err-new-password"></div>
+                  </div>
+                  <div class="field">
+                    <label for="confirm-password">تکرار رمز عبور جدید</label>
+                    <input id="confirm-password" class="field-input" type="password" autocomplete="new-password">
+                    <div class="field-error" id="err-confirm-password"></div>
+                  </div>
+                </div>
+                <div style="margin-top:18px;">
+                  <button type="submit" class="btn btn-primary">تغییر رمز عبور</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>تنظیمات اعلان‌ها</h2>
+                  <p>نحوه اطلاع‌رسانی سفارش و پیشنهادها را مشخص کنید.</p>
+                </div>
+              </div>
+              <form id="notif-form">
+                <div class="form-message" aria-live="polite"></div>
+                <div class="setting-row">
+                  <div>
+                    <h3>ایمیل وضعیت سفارش</h3>
+                    <p>در تغییر وضعیت سفارش، اطلاع‌رسانی ایمیلی دریافت کنید.</p>
+                  </div>
+                  <label class="switch">
+                    <input type="checkbox" id="notif-order-email" checked>
+                    <span class="switch-slider"></span>
+                  </label>
+                </div>
+                <div class="setting-row">
+                  <div>
+                    <h3>پیامک وضعیت سفارش</h3>
+                    <p>برای مراحل مهم سفارش پیامک دریافت کنید.</p>
+                  </div>
+                  <label class="switch">
+                    <input type="checkbox" id="notif-order-sms">
+                    <span class="switch-slider"></span>
+                  </label>
+                </div>
+                <div class="setting-row">
+                  <div>
+                    <h3>ایمیل پیشنهادها و موجودی</h3>
+                    <p>درباره پیشنهادهای مرتبط و محصولات جدید ایمیل دریافت کنید.</p>
+                  </div>
+                  <label class="switch">
+                    <input type="checkbox" id="notif-promo-email">
+                    <span class="switch-slider"></span>
+                  </label>
+                </div>
+                <div style="margin-top:18px;">
+                  <button type="submit" class="btn btn-primary">ذخیره تنظیمات</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Order detail modal -->
+  <div class="modal" id="order-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="order-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="order-modal-title">جزئیات سفارش</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="بستن">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="order-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Address modal -->
+  <div class="modal" id="address-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="address-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="address-modal-title">نشانی</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="بستن">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <form id="address-form" novalidate>
+          <input type="hidden" id="addr-id">
+          <div class="form-grid">
+            <div class="field">
+              <label for="addr-title">عنوان نشانی *</label>
+              <input id="addr-title" class="field-input" type="text" placeholder="مثال: دفتر مرکزی">
+              <div class="field-error" id="err-addr-title"></div>
+            </div>
+            <div class="field">
+              <label for="addr-receiver">نام گیرنده *</label>
+              <input id="addr-receiver" class="field-input" type="text">
+              <div class="field-error" id="err-addr-receiver"></div>
+            </div>
+            <div class="field">
+              <label for="addr-phone">شماره تماس *</label>
+              <input id="addr-phone" class="field-input" type="tel" inputmode="tel">
+              <div class="field-error" id="err-addr-phone"></div>
+            </div>
+            <div class="field">
+              <label for="addr-province">استان *</label>
+              <input id="addr-province" class="field-input" type="text">
+              <div class="field-error" id="err-addr-province"></div>
+            </div>
+            <div class="field">
+              <label for="addr-city">شهر *</label>
+              <input id="addr-city" class="field-input" type="text">
+              <div class="field-error" id="err-addr-city"></div>
+            </div>
+            <div class="field">
+              <label for="addr-postal">کد پستی</label>
+              <input id="addr-postal" class="field-input" type="text" inputmode="numeric" placeholder="۱۰ رقم">
+              <div class="field-error" id="err-addr-postal"></div>
+            </div>
+            <div class="field full">
+              <label for="addr-address">نشانی کامل *</label>
+              <textarea id="addr-address" class="field-input" placeholder="خیابان، کوچه، پلاک، واحد"></textarea>
+              <div class="field-error" id="err-addr-address"></div>
+            </div>
+            <div class="field full">
+              <label class="filter-check"><input type="checkbox" id="addr-default"><span>تنظیم به عنوان نشانی پیش‌فرض</span></label>
+            </div>
+          </div>
+          <div class="modal-footer" style="padding:0; border:0; margin-top:18px;">
+            <button type="button" class="btn btn-outline" data-close-modal>انصراف</button>
+            <button type="submit" class="btn btn-primary">ذخیره نشانی</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand" style="margin-bottom:8px;">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"></path><path d="m16.2 7.8 2.9-2.9"></path><path d="M18 12h4"></path><path d="m16.2 16.2 2.9 2.9"></path><path d="M12 18v4"></path><path d="m4.9 19.1 2.9-2.9"></path><path d="M2 12h4"></path><path d="m4.9 4.9 2.9 2.9"></path><circle cx="12" cy="12" r="3"></circle></svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name" style="color:#fff;">صنعت‌تامین</span>
+              <span class="brand-sub" style="color:#B9C4CB;">تجهیزات و قطعات مهندسی</span>
+            </span>
+          </div>
+          <p>تامین‌کننده قطعات صنعتی، یاتاقان، تجهیزات هیدرولیک و پنوماتیک، آب‌بند و ابزار دقیق برای واحدهای تولیدی، تعمیرات و پروژه‌های صنعتی.</p>
+          <div class="socials" aria-label="شبکه‌های اجتماعی">
+            <a class="social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="اینستاگرام">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="لینکدین">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a class="social-link" href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="تلگرام">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 2 11 13"></path><path d="M22 2 15 22l-4-9-9-4 20-7Z"></path></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-title">دسترسی سریع</h3>
+          <ul class="footer-links">
+            <li><a href="products.html">محصولات</a></li>
+            <li><a href="about.html">درباره ما</a></li>
+            <li><a href="contact.html">تماس با ما</a></li>
+            <li><a href="tracking.html">پیگیری سفارش</a></li>
+            <li><a href="account.html">حساب کاربری</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">راهنمای خرید</h3>
+          <ul class="footer-links">
+            <li><a href="terms.html">قوانین و شرایط</a></li>
+            <li><a href="privacy.html">حریم خصوصی</a></li>
+            <li><a href="cart.html">سبد خرید</a></li>
+            <li><a href="wishlist.html">لیست علاقه‌مندی</a></li>
+            <li><a href="tickets.html">پشتیبانی و تیکت</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">اطلاعات تماس</h3>
+          <ul class="footer-links footer-contact">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg><span>تهران، خیابان آزادی، نبش کوچه بهار، پلاک ۱۲۴، واحد ۳</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1A19.5 19.5 0 0 1 5.2 12.8 19.8 19.8 0 0 1 2.1 4.1 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.6a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6.1 6.1l1.5-1.3a2 2 0 0 1 2.1-.4c.8.3 1.7.6 2.6.7A2 2 0 0 1 22 17Z"></path></svg><a href="tel:+982188451230">۰۲۱-۸۸۴۵۱۲۳۰</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h16v16H4z" fill="none" opacity="0"></path><path d="M4 6h16v12H4z"></path><path d="m22 6-10 7L2 6"></path></svg><a href="mailto:info@sanattamin.ir">info@sanattamin.ir</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 3"></path></svg><span>شنبه تا چهارشنبه ۸:۳۰ تا ۱۷:۳۰ | پنجشنبه ۸:۳۰ تا ۱۳:۰۰</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© ۱۴۰۳ صنعت‌تامین. کلیه حقوق محفوظ است.</p>
+        <div class="footer-bottom-links">
+          <a href="terms.html">قوانین و شرایط</a>
+          <a href="privacy.html">حریم خصوصی</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>
