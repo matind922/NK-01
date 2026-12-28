@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="قطعات صنعتی">
+<defs>
+  <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#3A454D"/>
+    <stop offset="100%" stop-color="#1C252C"/>
+  </linearGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+    <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8D1D6"/>
+    <stop offset="50%" stop-color="#9AA5AC"/>
+    <stop offset="100%" stop-color="#7B868E"/>
+  </linearGradient>
+  <filter id="sh" x="-5%" y="-5%" width="115%" height="130%">
+    <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#000" flood-opacity="0.35"/>
+  </filter>
+</defs>
+<rect width="1600" height="1000" fill="url(#g1)"/>
+<rect width="1600" height="1000" fill="url(#grid)"/>
+<circle cx="1280" cy="260" r="420" fill="#E87524" fill-opacity="0.07"/>
+<circle cx="1280" cy="260" r="260" fill="none" stroke="#E87524" stroke-opacity="0.15" stroke-width="2"/>
+<circle cx="1280" cy="260" r="140" fill="none" stroke="#E87524" stroke-opacity="0.12" stroke-width="2"/>
+<g filter="url(#sh)" transform="translate(1180 520)">
+  <circle cx="0" cy="0" r="320" fill="url(#metal)"/>
+  <circle cx="0" cy="0" r="320" fill="none" stroke="#6F7A82" stroke-width="2"/>
+  <circle cx="0" cy="0" r="265" fill="#D7DEE2"/>
+  <circle cx="0" cy="0" r="220" fill="#AEB8BE" stroke="#7B868E" stroke-width="2"/>
+  <circle cx="0" cy="0" r="165" fill="#DCE2E5"/>
+  <circle cx="0" cy="0" r="115" fill="#EEF0EF" stroke="#8D979E" stroke-width="4"/>
+  <circle cx="0" cy="0" r="70" fill="#D2D9DD"/>
+  <g fill="#B8C3C9" stroke="#6F7A82" stroke-width="2">
+    <circle cx="0" cy="-190" r="36"/><circle cx="95" cy="-164" r="36"/>
+    <circle cx="164" cy="-95" r="36"/><circle cx="190" cy="0" r="36"/>
+    <circle cx="164" cy="95" r="36"/><circle cx="95" cy="164" r="36"/>
+    <circle cx="0" cy="190" r="36"/><circle cx="-95" cy="164" r="36"/>
+    <circle cx="-164" cy="95" r="36"/><circle cx="-190" cy="0" r="36"/>
+    <circle cx="-164" cy="-95" r="36"/><circle cx="-95" cy="-164" r="36"/>
+  </g>
+  <circle cx="0" cy="0" r="245" fill="none" stroke="#202A32" stroke-opacity="0.2" stroke-width="14"/>
+</g>
+<g filter="url(#sh)" transform="translate(720 680)" fill="#9AA5AC" stroke="#6F7A82" stroke-width="2">
+  <circle cx="0" cy="0" r="130" fill="url(#metal)"/>
+  <circle cx="0" cy="0" r="85" fill="#D8DEE2"/>
+  <circle cx="0" cy="0" r="45" fill="#3A454D"/>
+  <g fill="#AAB4BA">
+    <rect x="-28" y="-175" width="56" height="55" rx="6"/>
+    <rect x="-28" y="120" width="56" height="55" rx="6"/>
+    <rect x="-175" y="-28" width="55" height="56" rx="6"/>
+    <rect x="120" y="-28" width="55" height="56" rx="6"/>
+    <rect x="-28" y="-175" width="56" height="55" rx="6" transform="rotate(45)"/>
+    <rect x="-28" y="-175" width="56" height="55" rx="6" transform="rotate(90)"/>
+    <rect x="-28" y="-175" width="56" height="55" rx="6" transform="rotate(135)"/>
+  </g>
+</g>
+<g stroke="#E87524" stroke-opacity="0.5" stroke-width="2">
+  <line x1="120" y1="820" x2="420" y2="820"/>
+  <line x1="120" y1="840" x2="280" y2="840"/>
+</g>
+<text x="120" y="790" font-family="Arial, sans-serif" font-size="22" fill="#C5CDD2" letter-spacing="6">INDUSTRIAL PARTS SUPPLY</text>
+</svg>

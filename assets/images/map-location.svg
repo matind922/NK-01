@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs>
+  <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+    <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#C5CCD1" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1200" height="800" fill="#E8ECEE"/>
+<rect width="1200" height="800" fill="url(#grid)"/>
+<path d="M0 520 L300 480 L520 560 L760 420 L980 460 L1200 380" fill="none" stroke="#FFFFFF" stroke-width="26"/>
+<path d="M0 520 L300 480 L520 560 L760 420 L980 460 L1200 380" fill="none" stroke="#F7D7BF" stroke-width="14"/>
+<path d="M420 0 L460 260 L380 420 L520 560 L480 800" fill="none" stroke="#FFFFFF" stroke-width="22"/>
+<path d="M420 0 L460 260 L380 420 L520 560 L480 800" fill="none" stroke="#F7D7BF" stroke-width="12"/>
+<path d="M820 0 L780 300 L860 520 L800 800" fill="none" stroke="#FFFFFF" stroke-width="18"/>
+<path d="M820 0 L780 300 L860 520 L800 800" fill="none" stroke="#DDE3E6" stroke-width="10"/>
+<g transform="translate(620 360)">
+  <path d="M0-70C-38.7-70-70-38.7-70 0c0 52.5 70 130 70 130s70-77.5 70-130c0-38.7-31.3-70-70-70z" fill="#E87524"/>
+  <circle cx="0" cy="0" r="28" fill="#FFFFFF"/>
+  <circle cx="0" cy="0" r="10" fill="#202A32"/>
+</g>
+<g font-family="Arial, sans-serif">
+  <rect x="430" y="520" rx="10" ry="10" width="380" height="86" fill="#202A32"/>
+  <text x="620" y="555" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">دفتر مرکزی صنعت‌تامین</text>
+  <text x="620" y="586" text-anchor="middle" font-size="18" fill="#D5DADD">تهران، خیابان آزادی، پلاک ۱۲۴</text>
+</g>
+<g font-family="Arial, sans-serif" fill="#556069" font-size="18">
+  <text x="60" y="760">نقشه موقعیت دفتر مرکزی (برای مسیریابی از لینک مسیریابی استفاده کنید)</text>
+</g>
+</svg>

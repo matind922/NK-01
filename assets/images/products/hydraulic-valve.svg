@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#F3F4F2"/>
+    <stop offset="100%" stop-color="#E5E8E8"/>
+  </linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#D7DADB"/>
+    <stop offset="50%" stop-color="#AEB6BB"/>
+    <stop offset="100%" stop-color="#8E989F"/>
+  </linearGradient>
+  <linearGradient id="metal2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#C9D0D4"/>
+    <stop offset="100%" stop-color="#8A949B"/>
+  </linearGradient>
+  <filter id="shadow" x="-5%" y="-5%" width="115%" height="130%">
+    <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#202A32" flood-opacity="0.18"/>
+  </filter>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#202A32" stroke-opacity="0.04" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<rect width="1200" height="900" fill="url(#grid)"/>
+<circle cx="980" cy="160" r="220" fill="#E87524" fill-opacity="0.06"/>
+<circle cx="180" cy="760" r="260" fill="#202A32" fill-opacity="0.04"/>
+
+<g filter="url(#shadow)" transform="translate(600 470)">
+  <rect x="-300" y="-170" width="600" height="280" rx="18" fill="url(#metal)" stroke="#7E898F" stroke-width="2"/>
+  <rect x="-270" y="-140" width="540" height="80" rx="8" fill="#2F3A42"/>
+  <rect x="-250" y="-125" width="120" height="50" rx="4" fill="#3F4B53"/>
+  <rect x="-110" y="-125" width="120" height="50" rx="4" fill="#3F4B53"/>
+  <rect x="30" y="-125" width="120" height="50" rx="4" fill="#3F4B53"/>
+  <rect x="170" y="-125" width="80" height="50" rx="4" fill="#E87524"/>
+  <!-- ports -->
+  <g fill="#8F999F" stroke="#6F7A81" stroke-width="2">
+    <circle cx="-180" cy="150" r="38"/><circle cx="-60" cy="150" r="38"/>
+    <circle cx="60" cy="150" r="38"/><circle cx="180" cy="150" r="38"/>
+  </g>
+  <g fill="#5A656D">
+    <circle cx="-180" cy="150" r="18"/><circle cx="-60" cy="150" r="18"/>
+    <circle cx="60" cy="150" r="18"/><circle cx="180" cy="150" r="18"/>
+  </g>
+  <!-- mounting holes -->
+  <g fill="#556069">
+    <circle cx="-250" cy="60" r="10"/><circle cx="250" cy="60" r="10"/>
+    <circle cx="-250" cy="-10" r="10"/><circle cx="250" cy="-10" r="10"/>
+  </g>
+  <!-- coil boxes -->
+  <rect x="-360" y="-90" width="70" height="130" rx="10" fill="#202A32" stroke="#556069" stroke-width="2"/>
+  <rect x="290" y="-90" width="70" height="130" rx="10" fill="#202A32" stroke="#556069" stroke-width="2"/>
+  <rect x="-348" y="-70" width="46" height="30" rx="4" fill="#3A454D"/>
+  <rect x="302" y="-70" width="46" height="30" rx="4" fill="#3A454D"/>
+  <circle cx="-325" cy="10" r="6" fill="#E87524"/>
+  <circle cx="325" cy="10" r="6" fill="#E87524"/>
+  <!-- labels -->
+  <g font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#C5CCD1" text-anchor="middle">
+    <text x="-180" y="155">P</text><text x="-60" y="155">A</text>
+    <text x="60" y="155">B</text><text x="180" y="155">T</text>
+  </g>
+</g>
+<g font-family="Arial, sans-serif" fill="#202A32">
+  <text x="70" y="92" font-size="28" font-weight="700" fill="#556069">BOSCH REXROTH</text>
+  <text x="70" y="132" font-size="44" font-weight="700">4WE6 D62</text>
+  <text x="70" y="168" font-size="20" fill="#556069">شیر کنترل جهت برقی هیدرولیک</text>
+</g>
+<g transform="translate(70 760)" font-family="Arial, sans-serif">
+  <rect x="0" y="0" rx="6" ry="6" width="140" height="44" fill="#202A32"/>
+  <text x="70" y="28" text-anchor="middle" font-size="18" fill="#FFFFFF" font-weight="700">HYDRAULIC</text>
+</g>
+
+</svg>

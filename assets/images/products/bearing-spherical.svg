@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#F3F4F2"/>
+    <stop offset="100%" stop-color="#E5E8E8"/>
+  </linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#D7DADB"/>
+    <stop offset="50%" stop-color="#AEB6BB"/>
+    <stop offset="100%" stop-color="#8E989F"/>
+  </linearGradient>
+  <linearGradient id="metal2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#C9D0D4"/>
+    <stop offset="100%" stop-color="#8A949B"/>
+  </linearGradient>
+  <filter id="shadow" x="-5%" y="-5%" width="115%" height="130%">
+    <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#202A32" flood-opacity="0.18"/>
+  </filter>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#202A32" stroke-opacity="0.04" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<rect width="1200" height="900" fill="url(#grid)"/>
+<circle cx="980" cy="160" r="220" fill="#E87524" fill-opacity="0.06"/>
+<circle cx="180" cy="760" r="260" fill="#202A32" fill-opacity="0.04"/>
+
+<g filter="url(#shadow)" transform="translate(600 455)">
+  <ellipse cx="0" cy="215" rx="290" ry="42" fill="#202A32" fill-opacity="0.10"/>
+  <circle cx="0" cy="0" r="265" fill="url(#metal)"/>
+  <circle cx="0" cy="0" r="265" fill="none" stroke="#7B868D" stroke-width="2"/>
+  <circle cx="0" cy="0" r="225" fill="#D8DEE2"/>
+  <circle cx="0" cy="0" r="175" fill="#AEB8BE" stroke="#7F8A91" stroke-width="2"/>
+  <circle cx="0" cy="0" r="135" fill="#DCE1E4"/>
+  <circle cx="0" cy="0" r="95" fill="#F0F2F1" stroke="#8D979E" stroke-width="3"/>
+  <circle cx="0" cy="0" r="60" fill="#D8DEE2" stroke="#9AA4AB" stroke-width="2"/>
+  <!-- rollers two rows -->
+  <g fill="url(#metal2)" stroke="#6F7A81" stroke-width="1.2">
+    <!-- outer row -->
+    <g>
+      <ellipse cx="0" cy="-195" rx="22" ry="38"/><ellipse cx="96" cy="-170" rx="22" ry="38" transform="rotate(30 96 -170)"/>
+      <ellipse cx="170" cy="-96" rx="22" ry="38" transform="rotate(60 170 -96)"/><ellipse cx="195" cy="0" rx="22" ry="38" transform="rotate(90 195 0)"/>
+      <ellipse cx="170" cy="96" rx="22" ry="38" transform="rotate(120 170 96)"/><ellipse cx="96" cy="170" rx="22" ry="38" transform="rotate(150 96 170)"/>
+      <ellipse cx="0" cy="195" rx="22" ry="38"/><ellipse cx="-96" cy="170" rx="22" ry="38" transform="rotate(30 -96 170)"/>
+      <ellipse cx="-170" cy="96" rx="22" ry="38" transform="rotate(60 -170 96)"/><ellipse cx="-195" cy="0" rx="22" ry="38" transform="rotate(90 -195 0)"/>
+      <ellipse cx="-170" cy="-96" rx="22" ry="38" transform="rotate(120 -170 -96)"/><ellipse cx="-96" cy="-170" rx="22" ry="38" transform="rotate(150 -96 -170)"/>
+    </g>
+    <!-- inner row -->
+    <g>
+      <ellipse cx="0" cy="-150" rx="18" ry="30"/><ellipse cx="75" cy="-130" rx="18" ry="30" transform="rotate(30 75 -130)"/>
+      <ellipse cx="130" cy="-75" rx="18" ry="30" transform="rotate(60 130 -75)"/><ellipse cx="150" cy="0" rx="18" ry="30" transform="rotate(90 150 0)"/>
+      <ellipse cx="130" cy="75" rx="18" ry="30" transform="rotate(120 130 75)"/><ellipse cx="75" cy="130" rx="18" ry="30" transform="rotate(150 75 130)"/>
+      <ellipse cx="0" cy="150" rx="18" ry="30"/><ellipse cx="-75" cy="130" rx="18" ry="30" transform="rotate(30 -75 130)"/>
+      <ellipse cx="-130" cy="75" rx="18" ry="30" transform="rotate(60 -130 75)"/><ellipse cx="-150" cy="0" rx="18" ry="30" transform="rotate(90 -150 0)"/>
+      <ellipse cx="-130" cy="-75" rx="18" ry="30" transform="rotate(120 -130 -75)"/><ellipse cx="-75" cy="-130" rx="18" ry="30" transform="rotate(150 -75 -130)"/>
+    </g>
+  </g>
+  <circle cx="0" cy="0" r="112" fill="none" stroke="#E87524" stroke-opacity="0.35" stroke-width="6"/>
+</g>
+<g font-family="Arial, sans-serif" fill="#202A32">
+  <text x="70" y="92" font-size="28" font-weight="700" fill="#556069">SKF</text>
+  <text x="70" y="132" font-size="44" font-weight="700">22212 E</text>
+  <text x="70" y="168" font-size="20" fill="#556069">بلبرینگ بشکه‌ای دو ردیفه</text>
+</g>
+<g transform="translate(70 760)" font-family="Arial, sans-serif">
+  <rect x="0" y="0" rx="6" ry="6" width="190" height="44" fill="#202A32"/>
+  <text x="95" y="28" text-anchor="middle" font-size="18" fill="#FFFFFF" font-weight="700">SPHERICAL ROLLER</text>
+</g>
+
+</svg>
